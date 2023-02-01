@@ -26,3 +26,6 @@ Dell PowerEdge R720
 * [Spec Sheet](https://i.dell.com/sites/content/shared-content/data-sheets/en/Documents/Dell-PowerEdge-R720-Spec-Sheet.pdf)
 * [Owner's Manual](https://dl.dell.com/topicspdf/poweredge-r720_owners-manual_en-us.pdf)
 * [Technical Guide](https://downloads.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r720_Reference-Guide_en-us.pdf)
+
+Other
+* [Dell PowerEdge Rail Systems](https://i.dell.com/sites/csdocuments/Business_solutions_engineering-Docs_Documents/en/rail-rack-matrix.pdf)
