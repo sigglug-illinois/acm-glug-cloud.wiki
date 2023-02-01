@@ -1,4 +1,3 @@
-### Manuals for server hardware
 
 In general:<br/>
 The spec sheet is two pages and has high-level hardware information.<br/>
