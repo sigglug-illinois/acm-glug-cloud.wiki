@@ -1,0 +1,3 @@
+Silicon
+=======
+The ethernet ports on this motherboard are *probably* broken. I setup an ethernet network share from my laptop to IllinoisNet and it was not working at first, but after some debugging it turned out to be due to the motherboard's ethernet ports not working. The issue was corrected by using a usb3 ethernet adapter. This will likely need to be done permanently. If you change which usb ethernet adapter is used make sure to edit /etc/networing/interfaces (the really fucking long one is the usb adapter).
